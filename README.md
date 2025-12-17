@@ -26,4 +26,11 @@ Project snapshot
 <img width="1918" height="1079" alt="Screenshot 2025-12-15 150624" src="https://github.com/user-attachments/assets/7897762b-8bbd-4a6d-b629-16324cff6b1b" />
 
 
+<img width="1915" height="1077" alt="Screenshot 2025-12-15 142253" src="https://github.com/user-attachments/assets/ef9af1e9-7524-461c-9ff5-62e4212694ac" />
+
+
+<img width="1135" height="1049" alt="Screenshot 2025-12-15 165220" src="https://github.com/user-attachments/assets/4991a416-64ae-44a5-9575-70da9a10b17f" />
+
+
+
 
